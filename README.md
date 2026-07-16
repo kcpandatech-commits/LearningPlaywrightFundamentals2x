@@ -1,0 +1,2 @@
+# LearningPlaywrightFundamentals2x
+Learning Playwright Fundamentals and advanced concepts
